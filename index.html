@@ -99,6 +99,17 @@
       </div>
       <form class="estimator-form" id="estimateForm">
         <div class="estimator-grid">
+          <label>Név
+            <input name="customerName" type="text" required autocomplete="name" placeholder="Teljes név" />
+          </label>
+          <label>Email cím
+            <input name="customerEmail" type="email" required autocomplete="email" placeholder="nev@email.hu" />
+          </label>
+          <label>Telefonszám
+            <input name="customerPhone" type="tel" required autocomplete="tel" placeholder="+36..." />
+          </label>
+        </div>
+        <div class="estimator-grid">
           <label>Ingatlan típusa
             <select name="propertyType">
               <option>Lakás</option>

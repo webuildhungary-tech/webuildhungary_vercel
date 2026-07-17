@@ -14,9 +14,15 @@ module.exports = async function handler(req, res) {
   const area = Number(input.area || 0);
   const propertyType = String(input.propertyType || '').trim();
   const projectType = String(input.projectType || '').trim();
+  const customerName = String(input.customerName || '').trim();
+  const customerEmail = String(input.customerEmail || '').trim();
+  const customerPhone = String(input.customerPhone || '').trim();
 
   if (description.length < 12) {
     return send(res, 422, { error: 'Kerlek, irj nehany mondatot a tervezett munkarol.' });
+  }
+  if (!customerName || !isValidEmail(customerEmail) || customerPhone.length < 6) {
+    return send(res, 422, { error: 'Kerlek, add meg a neved, email cimed es telefonszamod.' });
   }
 
   const apiKey = process.env.OPENAI_API_KEY || '';
@@ -137,6 +143,10 @@ module.exports = async function handler(req, res) {
 
 function send(res, status, data) {
   res.status(status).json(data);
+}
+
+function isValidEmail(value) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 }
 
 function readCatalog() {
