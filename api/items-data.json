@@ -2288,5 +2288,165 @@
     "material": 3200000,
     "labor": 0,
     "qty": 0
+  },
+  {
+    "id": 230,
+    "category": "Általános tételek",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi helyszíni felmérés és műszaki pontosítás",
+    "unit": "alkalom",
+    "material": 0,
+    "labor": 55000,
+    "qty": 0
+  },
+  {
+    "id": 231,
+    "category": "Általános tételek",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi kivitelezési tétel - általános munkadíj",
+    "unit": "óra",
+    "material": 0,
+    "labor": 14000,
+    "qty": 0
+  },
+  {
+    "id": 232,
+    "category": "Általános tételek",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi anyagköltség tartalék",
+    "unit": "alkalom",
+    "material": 150000,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 233,
+    "category": "Általános tételek",
+    "group": "Fallback / egyedi tételek",
+    "name": "Kivitelezési tartalék összetett munkához",
+    "unit": "alkalom",
+    "material": 250000,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 234,
+    "category": "Előkészítés és bontás",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi bontási és előkészítési tétel",
+    "unit": "m²",
+    "material": 1200,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 235,
+    "category": "Szerkezetépítés",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi szerkezetépítési tétel",
+    "unit": "m²",
+    "material": 18000,
+    "labor": 16000,
+    "qty": 0
+  },
+  {
+    "id": 236,
+    "category": "Tető és bádogozás",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi tetőfedési vagy bádogos tétel",
+    "unit": "m²",
+    "material": 9500,
+    "labor": 8500,
+    "qty": 0
+  },
+  {
+    "id": 237,
+    "category": "Homlokzat",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi homlokzati vagy hőszigetelési tétel",
+    "unit": "m²",
+    "material": 8500,
+    "labor": 8500,
+    "qty": 0
+  },
+  {
+    "id": 238,
+    "category": "Nyílászárók",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi nyílászáró tétel",
+    "unit": "db",
+    "material": 95000,
+    "labor": 45000,
+    "qty": 0
+  },
+  {
+    "id": 239,
+    "category": "Belső felületképzés",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi belső felületképzési tétel",
+    "unit": "m²",
+    "material": 1200,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 240,
+    "category": "Burkolás",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi burkolási tétel",
+    "unit": "m²",
+    "material": 6500,
+    "labor": 9500,
+    "qty": 0
+  },
+  {
+    "id": 241,
+    "category": "Gépészet",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi gépészeti tétel",
+    "unit": "db",
+    "material": 85000,
+    "labor": 65000,
+    "qty": 0
+  },
+  {
+    "id": 242,
+    "category": "Villanyszerelés",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi villanyszerelési tétel",
+    "unit": "db",
+    "material": 25000,
+    "labor": 25000,
+    "qty": 0
+  },
+  {
+    "id": 243,
+    "category": "Kültéri munkák",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi kültéri vagy kertépítési tétel",
+    "unit": "m²",
+    "material": 6500,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 244,
+    "category": "Térkövezés",
+    "group": "Fallback / egyedi tételek",
+    "name": "Egyedi térkövezési vagy útépítési tétel",
+    "unit": "m²",
+    "material": 8500,
+    "labor": 8500,
+    "qty": 0
+  },
+  {
+    "id": 245,
+    "category": "Általános tételek",
+    "group": "Kulcsrakész irányár kiegészítés",
+    "name": "Kulcsrakész ház kiegészítő irányár hiányzó szakági tartalomra",
+    "unit": "m²",
+    "material": 120000,
+    "labor": 100000,
+    "qty": 0
   }
 ]

@@ -34,6 +34,16 @@ module.exports = async function handler(req, res) {
     return send(res, 500, { error: 'A teteltar nem olvashato.' });
   }
 
+  if (isComplexBuild(`${description} ${propertyType} ${projectType}`)) {
+    const deterministic = buildComplexEstimate({ description, area, propertyType, projectType });
+    return send(res, 200, priceEstimate(enrichEstimate(deterministic, catalog, {
+      description,
+      area,
+      propertyType,
+      projectType,
+    }), catalog));
+  }
+
   const candidateCatalog = selectCandidateItems(
     catalog,
     `${description} ${propertyType} ${projectType}`,
@@ -79,7 +89,7 @@ module.exports = async function handler(req, res) {
       {
         role: 'system',
         content:
-          'Te a We Build Hungary publikus arbecslo asszisztense vagy. Csak a megadott teteltarbol valaszthatsz catalog_id-t. Ne talalj ki arakat. Adj ovatos, tajekoztato jellegu becslest. Ha az informacio hianyos, tegyel fel rovid pontosito kerdeseket is.',
+          'Te a We Build Hungary publikus arbecslo asszisztense vagy. Csak a megadott teteltarbol valaszthatsz catalog_id-t. Ne talalj ki arakat. Ha nincs pontos tétel, valaszd a legkozelebbi Egyedi/altalanos szakagi iranyár tételt. Ne mondd azt, hogy valamit nem tudsz beárazni: hasznalj fallback tételt, és jelezd feltételezésként. Adj ovatos, tajekoztato jellegu becslest. Ha az informacio hianyos, tegyel fel rovid pontosito kerdeseket is.',
       },
       {
         role: 'user',
@@ -120,7 +130,8 @@ module.exports = async function handler(req, res) {
     return send(res, 502, { error: 'Az AI valasza nem volt feldolgozhato.' });
   }
 
-  const enriched = enrichEstimate(parsed, catalog, { description, area, propertyType, projectType });
+  const completed = ensureFallbackCoverage(parsed, catalog, { description, area, propertyType, projectType });
+  const enriched = enrichEstimate(completed, catalog, { description, area, propertyType, projectType });
   return send(res, 200, priceEstimate(enriched, catalog));
 };
 
@@ -179,6 +190,7 @@ function selectCandidateItems(catalog, text, limit) {
       const hay = `${item.category || ''} ${item.group || ''} ${item.name || ''}`.toLocaleLowerCase('hu-HU');
       let score = always.has(item.category) ? 2 : 0;
       if (requiredCategories.has(item.category)) score += 4;
+      if (String(item.group || '').includes('Fallback')) score += 3;
 
       for (const word of keywords) {
         if (hay.includes(word)) score += 3;
@@ -224,6 +236,8 @@ function getEstimatingRules(description, area, propertyType, projectType) {
     return [
       'Ne csak egy tételt válassz: minden említett munkanemhez adj külön releváns tételeket.',
       'Ha komplett felújítás vagy több szakág szerepel, legalább 8-12 tételben gondolkodj.',
+      'Ha nincs pontos tétel egy kért munkára, használd a megfelelő Egyedi/általános szakági irányár tételt.',
+      'Ne hagyj ki beárazatlan munkát csak azért, mert nincs pontos egyezés a katalógusban.',
     ];
   }
 
@@ -234,6 +248,25 @@ function getEstimatingRules(description, area, propertyType, projectType) {
     'Hőszivattyú és napelem említésekor a kapcsolódó anyag- és telepítési tételeket is válaszd, ne csak a szerelési munkadíjat.',
     `A megadott alapterület: ${Number(area || 0)} m2. Ha ez nulla vagy hiányzik, óvatos becslést adj és kérdezz vissza.`,
   ];
+}
+
+function buildComplexEstimate(project) {
+  return {
+    summary:
+      'Komplex kulcsrakész családi ház tájékoztató becslése fő szakági alapcsomaggal. A pontos összeg kiviteli tervek, műszaki tartalom és helyszíni egyeztetés alapján pontosítható.',
+    assumptions: [
+      'Az alapterület alapján becsült mennyiségek szerepelnek.',
+      'A becslés tartalmaz szerkezetépítési, tetőfedési, homlokzati, belsőépítési, gépészeti, villanyszerelési és projektvezetési alap tételeket.',
+      'A napelem és hőszivattyú irányárként szerepel, pontos méretezés nélkül.',
+    ],
+    questions: [
+      'Van-e kiviteli terv és energetikai méretezés?',
+      'Mekkora hőszivattyú és napelemes rendszer szerepel a tervben?',
+      'Milyen műszaki szintet szeretnétek: alap, középkategória vagy prémium?',
+    ],
+    confidence: 'alacsony',
+    line_items: [],
+  };
 }
 
 function isComplexBuild(text) {
@@ -255,6 +288,64 @@ function isComplexBuild(text) {
   const strong = strongTerms.some((term) => normalized.includes(term));
   const tradeCount = tradeTerms.filter((term) => normalized.includes(term)).length;
   return strong || tradeCount >= 3;
+}
+
+function ensureFallbackCoverage(estimate, catalog, project) {
+  const lines = Array.isArray(estimate.line_items) ? [...estimate.line_items] : [];
+  const existingIds = new Set(lines.map((line) => Number(line.catalog_id)));
+  const text = `${project.description} ${project.propertyType} ${project.projectType}`.toLocaleLowerCase('hu-HU');
+  const area = Math.max(1, Number(project.area || 0) || 1);
+  const byName = new Map(catalog.map((item) => [String(item.name).toLocaleLowerCase('hu-HU'), item]));
+  const addByName = (name, quantity, reason) => {
+    const item = byName.get(name.toLocaleLowerCase('hu-HU'));
+    if (!item || existingIds.has(Number(item.id))) return;
+    lines.push({ catalog_id: Number(item.id), quantity, reason });
+    existingIds.add(Number(item.id));
+  };
+
+  const fallbackRules = [
+    [['bont', 'elbont', 'vés'], 'Egyedi bontási és előkészítési tétel', Math.max(10, area * 0.2), 'Nem volt pontos bontási tétel, ezért szakági fallback irányár szerepel.'],
+    [['falaz', 'beton', 'szerkezet', 'alap'], 'Egyedi szerkezetépítési tétel', Math.max(10, area * 0.3), 'Nem volt pontos szerkezetépítési tétel, ezért szakági fallback irányár szerepel.'],
+    [['tető', 'cserép', 'bádog'], 'Egyedi tetőfedési vagy bádogos tétel', Math.max(10, area * 0.4), 'Nem volt pontos tetőfedési tétel, ezért szakági fallback irányár szerepel.'],
+    [['homlokzat', 'szigetelés', 'vakolat'], 'Egyedi homlokzati vagy hőszigetelési tétel', Math.max(10, area * 0.5), 'Nem volt pontos homlokzati tétel, ezért szakági fallback irányár szerepel.'],
+    [['ablak', 'ajtó', 'nyílászáró'], 'Egyedi nyílászáró tétel', 1, 'Nem volt pontos nyílászáró tétel, ezért szakági fallback irányár szerepel.'],
+    [['fest', 'glett', 'tapéta', 'felület'], 'Egyedi belső felületképzési tétel', Math.max(10, area), 'Nem volt pontos felületképzési tétel, ezért szakági fallback irányár szerepel.'],
+    [['burkol', 'járólap', 'csempe', 'parketta', 'padló'], 'Egyedi burkolási tétel', Math.max(10, area * 0.5), 'Nem volt pontos burkolási tétel, ezért szakági fallback irányár szerepel.'],
+    [['víz', 'gépészet', 'fűtés', 'hőszivattyú', 'klíma', 'szaniter'], 'Egyedi gépészeti tétel', 1, 'Nem volt pontos gépészeti tétel, ezért szakági fallback irányár szerepel.'],
+    [['villany', 'elektromos', 'lámpa', 'dugalj', 'kapcsoló', 'napelem'], 'Egyedi villanyszerelési tétel', 1, 'Nem volt pontos villanyszerelési tétel, ezért szakági fallback irányár szerepel.'],
+    [['kert', 'kerítés', 'terasz', 'kültér'], 'Egyedi kültéri vagy kertépítési tétel', Math.max(10, area * 0.2), 'Nem volt pontos kültéri tétel, ezért szakági fallback irányár szerepel.'],
+    [['térkő', 'járda', 'út', 'parkoló'], 'Egyedi térkövezési vagy útépítési tétel', Math.max(10, area * 0.2), 'Nem volt pontos térkövezési tétel, ezért szakági fallback irányár szerepel.'],
+  ];
+
+  for (const [keywords, fallbackName, quantity, reason] of fallbackRules) {
+    if (keywords.some((keyword) => text.includes(keyword))) {
+      addByName(fallbackName, quantity, reason);
+    }
+  }
+
+  if (!lines.length) {
+    addByName(
+      'Egyedi kivitelezési tétel - általános munkadíj',
+      8,
+      'A kéréshez nem volt biztos szakági egyezés, ezért általános kivitelezési irányár szerepel.'
+    );
+    addByName(
+      'Egyedi anyagköltség tartalék',
+      1,
+      'A kéréshez nem volt biztos anyag tétel, ezért anyagköltség-tartalék szerepel.'
+    );
+  }
+
+  return {
+    ...estimate,
+    assumptions: [
+      ...(estimate.assumptions || []),
+      ...(lines.length > (estimate.line_items || []).length
+        ? ['Ahol nem volt pontos katalógus-egyezés, ott szakági egyedi irányár tétel szerepel.']
+        : []),
+    ],
+    line_items: lines,
+  };
 }
 
 function enrichEstimate(estimate, catalog, project) {
@@ -290,6 +381,11 @@ function enrichEstimate(estimate, catalog, project) {
     [70, facadeArea, 'Üvegszövet hálózás és ragasztás homlokzatra.'],
     [71, facadeArea, 'Vékonyvakolat és színezés becsült homlokzati felületre.'],
     [74, facadeArea, 'Állványozás homlokzati munkákhoz.'],
+    [114, 8, 'Külső ablakok beépítési munkadíja becsült darabszámmal.'],
+    [115, 8, 'Külső ablakok anyagköltsége becsült darabszámmal.'],
+    [117, 1, 'Bejárati ajtó beépítése.'],
+    [118, 7, 'Beltéri ajtók beépítése becsült darabszámmal.'],
+    [119, 7, 'Beltéri ajtók anyagköltsége becsült darabszámmal.'],
     [86, insideSurface, 'Belső felületek alapozása.'],
     [87, insideSurface, 'Belső falak és mennyezet glettelése.'],
     [91, insideSurface, 'Belső festés fehér színnel.'],
@@ -307,6 +403,7 @@ function enrichEstimate(estimate, catalog, project) {
     [152, 1, 'Lakáselosztó szerelése.'],
     [171, area, 'Komplett új építésű villanyszerelés irányára alapterület alapján.'],
     [183, 40, 'Projektvezetés és szakági koordináció becsült óraszáma.'],
+    [245, area, 'Kulcsrakész háznál gyakori, még nem részletezett szakági és műszaki tartalom kiegészítő irányára.'],
   ];
 
   if (text.includes('napelem')) {
