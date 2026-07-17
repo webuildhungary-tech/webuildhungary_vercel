@@ -2258,5 +2258,35 @@
     "material": 1500,
     "labor": 3000,
     "qty": 0
+  },
+  {
+    "id": 227,
+    "category": "Villanyszerelés",
+    "group": "Megújuló energia irányár",
+    "name": "Napelemes rendszer anyag irányár 6-8 kWp",
+    "unit": "rendszer",
+    "material": 3200000,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 228,
+    "category": "Villanyszerelés",
+    "group": "Megújuló energia irányár",
+    "name": "Napelemes rendszer telepítés és beüzemelés",
+    "unit": "rendszer",
+    "material": 0,
+    "labor": 850000,
+    "qty": 0
+  },
+  {
+    "id": 229,
+    "category": "Gépészet",
+    "group": "Hőszivattyú irányár",
+    "name": "Hőszivattyús rendszer anyag irányár családi házhoz",
+    "unit": "rendszer",
+    "material": 3200000,
+    "labor": 0,
+    "qty": 0
   }
 ]
