@@ -1,0 +1,2262 @@
+[
+  {
+    "id": 1,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Helyszíni felmérés, organizáció",
+    "unit": "alkalom",
+    "material": 0,
+    "labor": 35000,
+    "qty": 0
+  },
+  {
+    "id": 2,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Felvonulás, kiszállás Budapest/Pest megye",
+    "unit": "alkalom",
+    "material": 0,
+    "labor": 45000,
+    "qty": 0
+  },
+  {
+    "id": 3,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Védőfóliázás, takarás",
+    "unit": "m²",
+    "material": 250,
+    "labor": 650,
+    "qty": 0
+  },
+  {
+    "id": 4,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Bútor mozgatás, helyiségen belül",
+    "unit": "óra",
+    "material": 0,
+    "labor": 9000,
+    "qty": 0
+  },
+  {
+    "id": 5,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Sitt zsákolás",
+    "unit": "m³",
+    "material": 1500,
+    "labor": 12000,
+    "qty": 0
+  },
+  {
+    "id": 6,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Konténer rendelés és sittszállítás 4-5 m³",
+    "unit": "db",
+    "material": 85000,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 7,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Kézi rakodás konténerbe",
+    "unit": "m³",
+    "material": 0,
+    "labor": 15000,
+    "qty": 0
+  },
+  {
+    "id": 8,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Csempeburkolat bontása",
+    "unit": "m²",
+    "material": 0,
+    "labor": 4200,
+    "qty": 0
+  },
+  {
+    "id": 9,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Járólap bontása",
+    "unit": "m²",
+    "material": 0,
+    "labor": 4500,
+    "qty": 0
+  },
+  {
+    "id": 10,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Aljzatbeton bontása 5-8 cm",
+    "unit": "m²",
+    "material": 0,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 11,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Válaszfal bontás tégla/gipszkarton",
+    "unit": "m²",
+    "material": 0,
+    "labor": 5500,
+    "qty": 0
+  },
+  {
+    "id": 12,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Nyílászáró bontása",
+    "unit": "db",
+    "material": 0,
+    "labor": 12000,
+    "qty": 0
+  },
+  {
+    "id": 13,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Radiátor bontása",
+    "unit": "db",
+    "material": 0,
+    "labor": 9000,
+    "qty": 0
+  },
+  {
+    "id": 14,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Szaniter bontása",
+    "unit": "db",
+    "material": 0,
+    "labor": 9000,
+    "qty": 0
+  },
+  {
+    "id": 15,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Tapéta eltávolítása",
+    "unit": "m²",
+    "material": 0,
+    "labor": 1200,
+    "qty": 0
+  },
+  {
+    "id": 16,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Festék kaparás, laza rétegek eltávolítása",
+    "unit": "m²",
+    "material": 150,
+    "labor": 1800,
+    "qty": 0
+  },
+  {
+    "id": 17,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Gépi vésés, hornyolás",
+    "unit": "fm",
+    "material": 0,
+    "labor": 2800,
+    "qty": 0
+  },
+  {
+    "id": 18,
+    "category": "Előkészítés és bontás",
+    "group": "Bontás / organizáció",
+    "name": "Alapozó takarítás, ipari porszívózás",
+    "unit": "m²",
+    "material": 100,
+    "labor": 550,
+    "qty": 0
+  },
+  {
+    "id": 19,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Humuszleszedés géppel",
+    "unit": "m²",
+    "material": 0,
+    "labor": 700,
+    "qty": 0
+  },
+  {
+    "id": 20,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Tükörkiemelés 20-30 cm",
+    "unit": "m²",
+    "material": 0,
+    "labor": 1800,
+    "qty": 0
+  },
+  {
+    "id": 21,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Kézi földkiemelés nehezen hozzáférhető helyen",
+    "unit": "m³",
+    "material": 0,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 22,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Föld elszállítás lerakóhelyre",
+    "unit": "m³",
+    "material": 6000,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 23,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Geotextília terítése",
+    "unit": "m²",
+    "material": 550,
+    "labor": 600,
+    "qty": 0
+  },
+  {
+    "id": 24,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "0-24 zúzottkő alap 15 cm anyaggal",
+    "unit": "m²",
+    "material": 2800,
+    "labor": 1800,
+    "qty": 0
+  },
+  {
+    "id": 25,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "0-32 zúzottkő alap 20 cm anyaggal",
+    "unit": "m²",
+    "material": 4200,
+    "labor": 2300,
+    "qty": 0
+  },
+  {
+    "id": 26,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Ágyazó homok/kőliszt 3-5 cm",
+    "unit": "m²",
+    "material": 1200,
+    "labor": 1200,
+    "qty": 0
+  },
+  {
+    "id": 27,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Rétegrendi tömörítés lapvibrátorral",
+    "unit": "m²",
+    "material": 0,
+    "labor": 900,
+    "qty": 0
+  },
+  {
+    "id": 28,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Kerti szegély betonágyba",
+    "unit": "fm",
+    "material": 2200,
+    "labor": 4200,
+    "qty": 0
+  },
+  {
+    "id": 29,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Kiemelt útszegély betonágyba",
+    "unit": "fm",
+    "material": 5200,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 30,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Térkő lerakás 6 cm, munkadíj",
+    "unit": "m²",
+    "material": 0,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 31,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Térkő lerakás 8 cm, munkadíj",
+    "unit": "m²",
+    "material": 0,
+    "labor": 7800,
+    "qty": 0
+  },
+  {
+    "id": 32,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Térkő anyag 6 cm normál",
+    "unit": "m²",
+    "material": 6500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 33,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Térkő anyag 8 cm teherbíró",
+    "unit": "m²",
+    "material": 8500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 34,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Térkő beszabás, vágás",
+    "unit": "fm",
+    "material": 0,
+    "labor": 1800,
+    "qty": 0
+  },
+  {
+    "id": 35,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Fugázóhomok, besöprés",
+    "unit": "m²",
+    "material": 350,
+    "labor": 800,
+    "qty": 0
+  },
+  {
+    "id": 36,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Vízelvezető folyóka beépítése",
+    "unit": "fm",
+    "material": 8500,
+    "labor": 5500,
+    "qty": 0
+  },
+  {
+    "id": 37,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Aknafedlap szintbe emelése",
+    "unit": "db",
+    "material": 12000,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 38,
+    "category": "Térkövezés",
+    "group": "Rétegrend / burkolat",
+    "name": "Kerti lépcső térkőből",
+    "unit": "fm",
+    "material": 8500,
+    "labor": 12000,
+    "qty": 0
+  },
+  {
+    "id": 39,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Sávalap ásása, zsaluzása",
+    "unit": "fm",
+    "material": 3500,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 40,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Sávalap beton C16/20 anyaggal",
+    "unit": "m³",
+    "material": 52000,
+    "labor": 22000,
+    "qty": 0
+  },
+  {
+    "id": 41,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Lemezalap betonozás C20/25",
+    "unit": "m³",
+    "material": 58000,
+    "labor": 26000,
+    "qty": 0
+  },
+  {
+    "id": 42,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Vasalás szerelése",
+    "unit": "kg",
+    "material": 650,
+    "labor": 450,
+    "qty": 0
+  },
+  {
+    "id": 43,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Zsaluzás sík felületen",
+    "unit": "m²",
+    "material": 3500,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 44,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Aljzatbeton 6 cm anyaggal",
+    "unit": "m²",
+    "material": 4200,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 45,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Esztrich aljzat 5 cm",
+    "unit": "m²",
+    "material": 3600,
+    "labor": 2900,
+    "qty": 0
+  },
+  {
+    "id": 46,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Falazás 10 cm válaszfal",
+    "unit": "m²",
+    "material": 4200,
+    "labor": 6800,
+    "qty": 0
+  },
+  {
+    "id": 47,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Falazás 30 cm tégla",
+    "unit": "m²",
+    "material": 9800,
+    "labor": 9500,
+    "qty": 0
+  },
+  {
+    "id": 48,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Ytong válaszfal 10 cm",
+    "unit": "m²",
+    "material": 6200,
+    "labor": 7200,
+    "qty": 0
+  },
+  {
+    "id": 49,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Koszorú zsaluzás, vasalás, betonozás",
+    "unit": "fm",
+    "material": 8500,
+    "labor": 9500,
+    "qty": 0
+  },
+  {
+    "id": 50,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Áthidaló beépítés",
+    "unit": "db",
+    "material": 9000,
+    "labor": 12000,
+    "qty": 0
+  },
+  {
+    "id": 51,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Kémény falazás/javítás",
+    "unit": "fm",
+    "material": 12000,
+    "labor": 16000,
+    "qty": 0
+  },
+  {
+    "id": 52,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Betonacél háló terítés",
+    "unit": "m²",
+    "material": 1200,
+    "labor": 900,
+    "qty": 0
+  },
+  {
+    "id": 53,
+    "category": "Szerkezetépítés",
+    "group": "Alapozás / falazás",
+    "name": "Lépcső betonozás egyszerű kivitelben",
+    "unit": "fok",
+    "material": 9500,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 54,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Tetőszerkezet ácsmunka egyszerű nyeregtető",
+    "unit": "m²",
+    "material": 0,
+    "labor": 9500,
+    "qty": 0
+  },
+  {
+    "id": 55,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Faanyag impregnált tetőszerkezethez",
+    "unit": "m²",
+    "material": 11500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 56,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Páraáteresztő tetőfólia",
+    "unit": "m²",
+    "material": 1200,
+    "labor": 900,
+    "qty": 0
+  },
+  {
+    "id": 57,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Ellenléc és tetőléc",
+    "unit": "m²",
+    "material": 1800,
+    "labor": 1500,
+    "qty": 0
+  },
+  {
+    "id": 58,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Cserépfedés munkadíj",
+    "unit": "m²",
+    "material": 0,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 59,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Betoncserép anyag alap",
+    "unit": "m²",
+    "material": 4500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 60,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Kerámia cserép anyag alap",
+    "unit": "m²",
+    "material": 6500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 61,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Ereszcsatorna szerelés horganyzott",
+    "unit": "fm",
+    "material": 4500,
+    "labor": 3200,
+    "qty": 0
+  },
+  {
+    "id": 62,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Lefolyócső szerelés",
+    "unit": "fm",
+    "material": 3800,
+    "labor": 2800,
+    "qty": 0
+  },
+  {
+    "id": 63,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Szegélybádogozás",
+    "unit": "fm",
+    "material": 5200,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 64,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Tetőablak beépítés",
+    "unit": "db",
+    "material": 35000,
+    "labor": 65000,
+    "qty": 0
+  },
+  {
+    "id": 65,
+    "category": "Tető és bádogozás",
+    "group": "Tetőfedés",
+    "name": "Hófogó beépítés",
+    "unit": "fm",
+    "material": 3500,
+    "labor": 2500,
+    "qty": 0
+  },
+  {
+    "id": 66,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Homlokzati EPS hőszigetelés 10 cm rendszer",
+    "unit": "m²",
+    "material": 6200,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 67,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Homlokzati EPS hőszigetelés 15 cm rendszer",
+    "unit": "m²",
+    "material": 7800,
+    "labor": 7200,
+    "qty": 0
+  },
+  {
+    "id": 68,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Kőzetgyapot homlokzati szigetelés 15 cm",
+    "unit": "m²",
+    "material": 12500,
+    "labor": 8500,
+    "qty": 0
+  },
+  {
+    "id": 69,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Dűbelezés",
+    "unit": "m²",
+    "material": 800,
+    "labor": 900,
+    "qty": 0
+  },
+  {
+    "id": 70,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Üvegszövet hálózás, ragasztás",
+    "unit": "m²",
+    "material": 1800,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 71,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Vékonyvakolat, színezés",
+    "unit": "m²",
+    "material": 2800,
+    "labor": 3200,
+    "qty": 0
+  },
+  {
+    "id": 72,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Lábazati XPS 10 cm",
+    "unit": "m²",
+    "material": 8500,
+    "labor": 6200,
+    "qty": 0
+  },
+  {
+    "id": 73,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Lábazati vakolat",
+    "unit": "m²",
+    "material": 3500,
+    "labor": 4200,
+    "qty": 0
+  },
+  {
+    "id": 74,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Állványozás homlokzathoz",
+    "unit": "m²",
+    "material": 0,
+    "labor": 2200,
+    "qty": 0
+  },
+  {
+    "id": 75,
+    "category": "Homlokzat",
+    "group": "Hőszigetelés / vakolat",
+    "name": "Párkány beépítés külső",
+    "unit": "fm",
+    "material": 4500,
+    "labor": 4200,
+    "qty": 0
+  },
+  {
+    "id": 76,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Gipszkarton válaszfal egy réteg",
+    "unit": "m²",
+    "material": 4800,
+    "labor": 6800,
+    "qty": 0
+  },
+  {
+    "id": 77,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Gipszkarton válaszfal két réteg",
+    "unit": "m²",
+    "material": 7200,
+    "labor": 8600,
+    "qty": 0
+  },
+  {
+    "id": 78,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Gipszkarton előtétfal",
+    "unit": "m²",
+    "material": 4200,
+    "labor": 6200,
+    "qty": 0
+  },
+  {
+    "id": 79,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Gipszkarton álmennyezet egyszerű",
+    "unit": "m²",
+    "material": 5200,
+    "labor": 7600,
+    "qty": 0
+  },
+  {
+    "id": 80,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Gipszkarton dobozolás",
+    "unit": "fm",
+    "material": 3500,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 81,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Kőzetgyapot hangszigetelés gipszkartonba",
+    "unit": "m²",
+    "material": 3200,
+    "labor": 1800,
+    "qty": 0
+  },
+  {
+    "id": 82,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Élvédőzés",
+    "unit": "fm",
+    "material": 450,
+    "labor": 1200,
+    "qty": 0
+  },
+  {
+    "id": 83,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Vakolatjavítás",
+    "unit": "m²",
+    "material": 1200,
+    "labor": 3200,
+    "qty": 0
+  },
+  {
+    "id": 84,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Gépi vakolat beltér",
+    "unit": "m²",
+    "material": 2800,
+    "labor": 4200,
+    "qty": 0
+  },
+  {
+    "id": 85,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Kézi vakolat javító",
+    "unit": "m²",
+    "material": 2500,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 86,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Mélyalapozás festés előtt",
+    "unit": "m²",
+    "material": 350,
+    "labor": 450,
+    "qty": 0
+  },
+  {
+    "id": 87,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Glettelés Q2 két réteg",
+    "unit": "m²",
+    "material": 650,
+    "labor": 2200,
+    "qty": 0
+  },
+  {
+    "id": 88,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Glettelés Q3 minőség",
+    "unit": "m²",
+    "material": 850,
+    "labor": 2900,
+    "qty": 0
+  },
+  {
+    "id": 89,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Glettelés Q4 prémium",
+    "unit": "m²",
+    "material": 1200,
+    "labor": 4200,
+    "qty": 0
+  },
+  {
+    "id": 90,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Csiszolás, portalanítás",
+    "unit": "m²",
+    "material": 100,
+    "labor": 650,
+    "qty": 0
+  },
+  {
+    "id": 91,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Diszperziós festés 2 réteg fehér",
+    "unit": "m²",
+    "material": 400,
+    "labor": 1000,
+    "qty": 0
+  },
+  {
+    "id": 92,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Diszperziós festés 2 réteg színes",
+    "unit": "m²",
+    "material": 850,
+    "labor": 1900,
+    "qty": 0
+  },
+  {
+    "id": 93,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Mosható festék 2 réteg",
+    "unit": "m²",
+    "material": 1400,
+    "labor": 2300,
+    "qty": 0
+  },
+  {
+    "id": 94,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Penészgátló festés",
+    "unit": "m²",
+    "material": 1200,
+    "labor": 2400,
+    "qty": 0
+  },
+  {
+    "id": 95,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Tapétázás alap tapétával",
+    "unit": "m²",
+    "material": 2500,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 96,
+    "category": "Belső felületképzés",
+    "group": "Gipszkarton / glett / festés",
+    "name": "Dekorfal festés / effekt",
+    "unit": "m²",
+    "material": 2800,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 97,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Aljzatkiegyenlítés 1-3 mm",
+    "unit": "m²",
+    "material": 1400,
+    "labor": 2000,
+    "qty": 0
+  },
+  {
+    "id": 98,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Kenhető vízszigetelés 2 réteg",
+    "unit": "m²",
+    "material": 2800,
+    "labor": 2500,
+    "qty": 0
+  },
+  {
+    "id": 99,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Hajlaterősítő szalag beépítése",
+    "unit": "fm",
+    "material": 650,
+    "labor": 900,
+    "qty": 0
+  },
+  {
+    "id": 100,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Hidegburkolás padlón normál méret",
+    "unit": "m²",
+    "material": 0,
+    "labor": 11000,
+    "qty": 0
+  },
+  {
+    "id": 101,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Hidegburkolás falon normál méret",
+    "unit": "m²",
+    "material": 0,
+    "labor": 12000,
+    "qty": 0
+  },
+  {
+    "id": 102,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Nagyformátumú lap burkolása",
+    "unit": "m²",
+    "material": 0,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 103,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Mozaik burkolás",
+    "unit": "m²",
+    "material": 0,
+    "labor": 22000,
+    "qty": 0
+  },
+  {
+    "id": 104,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Burkolólap anyag középkategória",
+    "unit": "m²",
+    "material": 8500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 105,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Csemperagasztó, fuga, segédanyag",
+    "unit": "m²",
+    "material": 2800,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 106,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Szilikonozás",
+    "unit": "fm",
+    "material": 450,
+    "labor": 1200,
+    "qty": 0
+  },
+  {
+    "id": 107,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Laminált padló lerakás",
+    "unit": "m²",
+    "material": 0,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 108,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Laminált padló anyag alap",
+    "unit": "m²",
+    "material": 4500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 109,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "SPC padló lerakás",
+    "unit": "m²",
+    "material": 0,
+    "labor": 4500,
+    "qty": 0
+  },
+  {
+    "id": 110,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "SPC padló anyag alap",
+    "unit": "m²",
+    "material": 8500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 111,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Szegőléc beépítés",
+    "unit": "fm",
+    "material": 2500,
+    "labor": 1500,
+    "qty": 0
+  },
+  {
+    "id": 112,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Küszöbprofil beépítés",
+    "unit": "db",
+    "material": 3500,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 113,
+    "category": "Burkolás",
+    "group": "Hideg- és melegburkolat",
+    "name": "Lépcső burkolás",
+    "unit": "fok",
+    "material": 6500,
+    "labor": 16000,
+    "qty": 0
+  },
+  {
+    "id": 114,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Műanyag ablak beépítés",
+    "unit": "db",
+    "material": 0,
+    "labor": 28000,
+    "qty": 0
+  },
+  {
+    "id": 115,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Műanyag ablak anyag közepes méret",
+    "unit": "db",
+    "material": 95000,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 116,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Erkélyajtó beépítés",
+    "unit": "db",
+    "material": 0,
+    "labor": 42000,
+    "qty": 0
+  },
+  {
+    "id": 117,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Bejárati ajtó beépítés",
+    "unit": "db",
+    "material": 0,
+    "labor": 65000,
+    "qty": 0
+  },
+  {
+    "id": 118,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Beltéri ajtó beépítés tokkal",
+    "unit": "db",
+    "material": 0,
+    "labor": 35000,
+    "qty": 0
+  },
+  {
+    "id": 119,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Beltéri ajtó anyag alap",
+    "unit": "db",
+    "material": 65000,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 120,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Purhab, rögzítőanyag nyílászáróhoz",
+    "unit": "db",
+    "material": 4500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 121,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Belső párkány beépítés",
+    "unit": "fm",
+    "material": 2500,
+    "labor": 2800,
+    "qty": 0
+  },
+  {
+    "id": 122,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Külső párkány beépítés",
+    "unit": "fm",
+    "material": 4500,
+    "labor": 4200,
+    "qty": 0
+  },
+  {
+    "id": 123,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Redőny beépítés kézi",
+    "unit": "db",
+    "material": 0,
+    "labor": 25000,
+    "qty": 0
+  },
+  {
+    "id": 124,
+    "category": "Nyílászárók",
+    "group": "Ablak / ajtó / árnyékolás",
+    "name": "Szúnyogháló beépítés",
+    "unit": "db",
+    "material": 0,
+    "labor": 15000,
+    "qty": 0
+  },
+  {
+    "id": 125,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Hideg-meleg víz kiállás készítése",
+    "unit": "db",
+    "material": 12000,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 126,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Lefolyó kiállás készítése",
+    "unit": "db",
+    "material": 8500,
+    "labor": 15000,
+    "qty": 0
+  },
+  {
+    "id": 127,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Mosdó felszerelés",
+    "unit": "db",
+    "material": 25000,
+    "labor": 25000,
+    "qty": 0
+  },
+  {
+    "id": 128,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "WC csésze felszerelés",
+    "unit": "db",
+    "material": 22000,
+    "labor": 28000,
+    "qty": 0
+  },
+  {
+    "id": 129,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Geberit falsík alatti tartály beépítés",
+    "unit": "db",
+    "material": 75000,
+    "labor": 55000,
+    "qty": 0
+  },
+  {
+    "id": 130,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Zuhanytálca beépítés",
+    "unit": "db",
+    "material": 45000,
+    "labor": 45000,
+    "qty": 0
+  },
+  {
+    "id": 131,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Kád beépítés",
+    "unit": "db",
+    "material": 65000,
+    "labor": 55000,
+    "qty": 0
+  },
+  {
+    "id": 132,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Csaptelep felszerelés",
+    "unit": "db",
+    "material": 12000,
+    "labor": 12000,
+    "qty": 0
+  },
+  {
+    "id": 133,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Mosógép kiállás",
+    "unit": "db",
+    "material": 15000,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 134,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Mosogatógép kiállás",
+    "unit": "db",
+    "material": 15000,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 135,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Kerti csap kialakítás",
+    "unit": "db",
+    "material": 18000,
+    "labor": 25000,
+    "qty": 0
+  },
+  {
+    "id": 136,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Belső csatorna alapvezeték",
+    "unit": "fm",
+    "material": 3500,
+    "labor": 4800,
+    "qty": 0
+  },
+  {
+    "id": 137,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Külső KG csatorna fektetés",
+    "unit": "fm",
+    "material": 4200,
+    "labor": 5500,
+    "qty": 0
+  },
+  {
+    "id": 138,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Tisztítóakna beépítés",
+    "unit": "db",
+    "material": 45000,
+    "labor": 35000,
+    "qty": 0
+  },
+  {
+    "id": 139,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Padlófűtés csőfektetés anyaggal",
+    "unit": "m²",
+    "material": 5200,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 140,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Padlófűtés osztó-gyűjtő szerelés",
+    "unit": "kör",
+    "material": 28000,
+    "labor": 22000,
+    "qty": 0
+  },
+  {
+    "id": 141,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Radiátor kiállás párban",
+    "unit": "db",
+    "material": 18000,
+    "labor": 22000,
+    "qty": 0
+  },
+  {
+    "id": 142,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Radiátor felszerelés",
+    "unit": "db",
+    "material": 45000,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 143,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Gázkazán beépítés alap",
+    "unit": "db",
+    "material": 0,
+    "labor": 180000,
+    "qty": 0
+  },
+  {
+    "id": 144,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Hőszivattyú beltéri/kültéri egység szerelés",
+    "unit": "db",
+    "material": 0,
+    "labor": 280000,
+    "qty": 0
+  },
+  {
+    "id": 145,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Puffertartály bekötés",
+    "unit": "db",
+    "material": 85000,
+    "labor": 95000,
+    "qty": 0
+  },
+  {
+    "id": 146,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Használati melegvíz tartály bekötés",
+    "unit": "db",
+    "material": 65000,
+    "labor": 85000,
+    "qty": 0
+  },
+  {
+    "id": 147,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Split klíma telepítés 3 m csőhosszig",
+    "unit": "db",
+    "material": 65000,
+    "labor": 95000,
+    "qty": 0
+  },
+  {
+    "id": 148,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Hővisszanyerős szellőző csövezés",
+    "unit": "m²",
+    "material": 4500,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 149,
+    "category": "Gépészet",
+    "group": "Víz / fűtés / hűtés",
+    "name": "Fürdő ventilátor beépítés",
+    "unit": "db",
+    "material": 18000,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 150,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Mérőhely szabványosítás előkészítés",
+    "unit": "db",
+    "material": 120000,
+    "labor": 180000,
+    "qty": 0
+  },
+  {
+    "id": 151,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Földelés, EPH kialakítás",
+    "unit": "db",
+    "material": 45000,
+    "labor": 65000,
+    "qty": 0
+  },
+  {
+    "id": 152,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Lakáselosztó szerelés 24 modulos",
+    "unit": "db",
+    "material": 65000,
+    "labor": 95000,
+    "qty": 0
+  },
+  {
+    "id": 153,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Kismegszakító / FI relé anyag átlag",
+    "unit": "db",
+    "material": 6500,
+    "labor": 2500,
+    "qty": 0
+  },
+  {
+    "id": 154,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Védőcsövezés falban",
+    "unit": "fm",
+    "material": 450,
+    "labor": 1200,
+    "qty": 0
+  },
+  {
+    "id": 155,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Vezetékezés 3x1,5/3x2,5 átlag",
+    "unit": "fm",
+    "material": 650,
+    "labor": 900,
+    "qty": 0
+  },
+  {
+    "id": 156,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Kapcsoló kiállás kialakítás",
+    "unit": "db",
+    "material": 3500,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 157,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Dugalj kiállás kialakítás",
+    "unit": "db",
+    "material": 3800,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 158,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Lámpakiállás kialakítás",
+    "unit": "db",
+    "material": 2800,
+    "labor": 5500,
+    "qty": 0
+  },
+  {
+    "id": 159,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Szerelvény szerelés kapcsoló/dugalj",
+    "unit": "db",
+    "material": 3500,
+    "labor": 2800,
+    "qty": 0
+  },
+  {
+    "id": 160,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Spot lámpa kiállás",
+    "unit": "db",
+    "material": 2200,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 161,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "LED szalag profil és bekötés",
+    "unit": "fm",
+    "material": 4500,
+    "labor": 3500,
+    "qty": 0
+  },
+  {
+    "id": 162,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Kültéri lámpa kiállás",
+    "unit": "db",
+    "material": 4500,
+    "labor": 7500,
+    "qty": 0
+  },
+  {
+    "id": 163,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Kaputelefon előkészítés",
+    "unit": "db",
+    "material": 18000,
+    "labor": 25000,
+    "qty": 0
+  },
+  {
+    "id": 164,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Kamera kiállás UTP+230V",
+    "unit": "db",
+    "material": 12000,
+    "labor": 16000,
+    "qty": 0
+  },
+  {
+    "id": 165,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Riasztó érzékelő kiállás",
+    "unit": "db",
+    "material": 6500,
+    "labor": 9500,
+    "qty": 0
+  },
+  {
+    "id": 166,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "LAN végpont kiépítés Cat6",
+    "unit": "db",
+    "material": 8500,
+    "labor": 12000,
+    "qty": 0
+  },
+  {
+    "id": 167,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "TV koax végpont",
+    "unit": "db",
+    "material": 5500,
+    "labor": 8500,
+    "qty": 0
+  },
+  {
+    "id": 168,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Redőny motor kiállás",
+    "unit": "db",
+    "material": 6500,
+    "labor": 12000,
+    "qty": 0
+  },
+  {
+    "id": 169,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Okosotthon relé bekötés",
+    "unit": "db",
+    "material": 8500,
+    "labor": 9500,
+    "qty": 0
+  },
+  {
+    "id": 170,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Elektromos jegyzőkönyv, mérés",
+    "unit": "alkalom",
+    "material": 0,
+    "labor": 65000,
+    "qty": 0
+  },
+  {
+    "id": 171,
+    "category": "Villanyszerelés",
+    "group": "Erősáram / gyengeáram",
+    "name": "Villanyszerelés komplett új építés irányár",
+    "unit": "m²",
+    "material": 8500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 172,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "Drótfonatos kerítés készítés",
+    "unit": "fm",
+    "material": 6500,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 173,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "Táblás kerítés szerelés",
+    "unit": "fm",
+    "material": 9500,
+    "labor": 8500,
+    "qty": 0
+  },
+  {
+    "id": 174,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "Zsalukő támfal építés",
+    "unit": "m²",
+    "material": 12000,
+    "labor": 15000,
+    "qty": 0
+  },
+  {
+    "id": 175,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "Kerti szegély műanyag/fém",
+    "unit": "fm",
+    "material": 1500,
+    "labor": 1800,
+    "qty": 0
+  },
+  {
+    "id": 176,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "Termőföld terítés",
+    "unit": "m³",
+    "material": 8500,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 177,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "Füvesítés vetéssel",
+    "unit": "m²",
+    "material": 450,
+    "labor": 650,
+    "qty": 0
+  },
+  {
+    "id": 178,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "Gyepszőnyeg fektetés",
+    "unit": "m²",
+    "material": 2800,
+    "labor": 1800,
+    "qty": 0
+  },
+  {
+    "id": 179,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "Öntözőrendszer alap kiépítés",
+    "unit": "m²",
+    "material": 2200,
+    "labor": 2200,
+    "qty": 0
+  },
+  {
+    "id": 180,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "Terasz fa/WPC alépítmény",
+    "unit": "m²",
+    "material": 8500,
+    "labor": 9500,
+    "qty": 0
+  },
+  {
+    "id": 181,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "WPC teraszburkolat lerakás anyag nélkül",
+    "unit": "m²",
+    "material": 0,
+    "labor": 9500,
+    "qty": 0
+  },
+  {
+    "id": 182,
+    "category": "Kültéri munkák",
+    "group": "Kerítés / kert / terasz",
+    "name": "WPC burkolat anyag közép",
+    "unit": "m²",
+    "material": 14500,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 183,
+    "category": "Általános tételek",
+    "group": "Logisztika / járulékos",
+    "name": "Projektvezetés / koordináció",
+    "unit": "óra",
+    "material": 0,
+    "labor": 14000,
+    "qty": 0
+  },
+  {
+    "id": 184,
+    "category": "Általános tételek",
+    "group": "Logisztika / járulékos",
+    "name": "Anyagbeszerzés és logisztika",
+    "unit": "óra",
+    "material": 0,
+    "labor": 12000,
+    "qty": 0
+  },
+  {
+    "id": 185,
+    "category": "Általános tételek",
+    "group": "Logisztika / járulékos",
+    "name": "Takarítás munkavégzés után",
+    "unit": "m²",
+    "material": 150,
+    "labor": 650,
+    "qty": 0
+  },
+  {
+    "id": 186,
+    "category": "Általános tételek",
+    "group": "Logisztika / járulékos",
+    "name": "Végső nagytakarítás",
+    "unit": "m²",
+    "material": 450,
+    "labor": 900,
+    "qty": 0
+  },
+  {
+    "id": 187,
+    "category": "Általános tételek",
+    "group": "Logisztika / járulékos",
+    "name": "Kiszállás vidékre",
+    "unit": "km",
+    "material": 0,
+    "labor": 350,
+    "qty": 0
+  },
+  {
+    "id": 188,
+    "category": "Általános tételek",
+    "group": "Logisztika / járulékos",
+    "name": "Gépbérlet lapvibrátor",
+    "unit": "nap",
+    "material": 18000,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 189,
+    "category": "Általános tételek",
+    "group": "Logisztika / járulékos",
+    "name": "Gépbérlet vésőgép",
+    "unit": "nap",
+    "material": 12000,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 190,
+    "category": "Általános tételek",
+    "group": "Logisztika / járulékos",
+    "name": "Gépbérlet állvány",
+    "unit": "nap",
+    "material": 15000,
+    "labor": 0,
+    "qty": 0
+  },
+  {
+    "id": 191,
+    "category": "Belső felületképzés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Falak glettelésének javítása, élképzés, ahol szükséges",
+    "unit": "m²",
+    "material": 800,
+    "labor": 3000,
+    "qty": 0
+  },
+  {
+    "id": 192,
+    "category": "Belső felületképzés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Falak alapozása egyszeri gletteléssel",
+    "unit": "m²",
+    "material": 600,
+    "labor": 700,
+    "qty": 0
+  },
+  {
+    "id": 193,
+    "category": "Belső felületképzés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Geotextil takarás, borítás",
+    "unit": "m²",
+    "material": 900,
+    "labor": 1300,
+    "qty": 0
+  },
+  {
+    "id": 194,
+    "category": "Belső felületképzés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Gipszkarton álmennyezet akusztikus lengőkengyellel",
+    "unit": "m²",
+    "material": 6200,
+    "labor": 7500,
+    "qty": 0
+  },
+  {
+    "id": 195,
+    "category": "Belső felületképzés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Gipszkarton fal építése hanggátló szigeteléssel",
+    "unit": "m²",
+    "material": 8600,
+    "labor": 7150,
+    "qty": 0
+  },
+  {
+    "id": 196,
+    "category": "Előkészítés és bontás",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Burkolatok bontása és elszállítása",
+    "unit": "m²",
+    "material": 2000,
+    "labor": 6500,
+    "qty": 0
+  },
+  {
+    "id": 197,
+    "category": "Előkészítés és bontás",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Beltéri ajtók bontása és elszállítása",
+    "unit": "db",
+    "material": 25000,
+    "labor": 30000,
+    "qty": 0
+  },
+  {
+    "id": 198,
+    "category": "Burkolás",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Laminált parketta fektetése XPS habra",
+    "unit": "m²",
+    "material": 9000,
+    "labor": 4000,
+    "qty": 0
+  },
+  {
+    "id": 199,
+    "category": "Burkolás",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Laminált vagy vinyl parketta fektetése XPS habra",
+    "unit": "m²",
+    "material": 11000,
+    "labor": 6000,
+    "qty": 0
+  },
+  {
+    "id": 200,
+    "category": "Burkolás",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Talajkiegyenlítés Baumit Alpha 2000 használatával",
+    "unit": "m²",
+    "material": 9000,
+    "labor": 6000,
+    "qty": 0
+  },
+  {
+    "id": 201,
+    "category": "Burkolás",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Fürdő padló és fal burkolása 30x60 cm lapmérettel",
+    "unit": "m²",
+    "material": 9500,
+    "labor": 17000,
+    "qty": 0
+  },
+  {
+    "id": 202,
+    "category": "Burkolás",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Kent vízszigetelés hajlaterősítő szalaggal",
+    "unit": "m²",
+    "material": 2800,
+    "labor": 2500,
+    "qty": 0
+  },
+  {
+    "id": 203,
+    "category": "Burkolás",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Fugázás és élek szilikonozása fürdőben",
+    "unit": "db",
+    "material": 45000,
+    "labor": 85000,
+    "qty": 0
+  },
+  {
+    "id": 204,
+    "category": "Villanyszerelés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Dugaljak kialakítása",
+    "unit": "db",
+    "material": 7500,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 205,
+    "category": "Villanyszerelés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Világítási körök kialakítása",
+    "unit": "db",
+    "material": 7500,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 206,
+    "category": "Villanyszerelés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "UTP hálózat kialakítása",
+    "unit": "db",
+    "material": 7500,
+    "labor": 18000,
+    "qty": 0
+  },
+  {
+    "id": 207,
+    "category": "Villanyszerelés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Elektromos szerelvényezés",
+    "unit": "db",
+    "material": 3500,
+    "labor": 2800,
+    "qty": 0
+  },
+  {
+    "id": 208,
+    "category": "Villanyszerelés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Falhornyok kialakítása, védőcsövezés falban és mennyezetben",
+    "unit": "db",
+    "material": 47000,
+    "labor": 65000,
+    "qty": 0
+  },
+  {
+    "id": 209,
+    "category": "Villanyszerelés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Elektromos lakáselosztó kialakítása",
+    "unit": "db",
+    "material": 290000,
+    "labor": 260000,
+    "qty": 0
+  },
+  {
+    "id": 210,
+    "category": "Villanyszerelés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Falon kívül kábelcsatorna kialakítása",
+    "unit": "m",
+    "material": 500,
+    "labor": 800,
+    "qty": 0
+  },
+  {
+    "id": 211,
+    "category": "Villanyszerelés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Kábelezés",
+    "unit": "m",
+    "material": 500,
+    "labor": 400,
+    "qty": 0
+  },
+  {
+    "id": 212,
+    "category": "Villanyszerelés",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Dugaszoló aljzat felszerelése dupla",
+    "unit": "db",
+    "material": 2500,
+    "labor": 3000,
+    "qty": 0
+  },
+  {
+    "id": 213,
+    "category": "Gépészet",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Vízhálózat kialakítása elektromos vízmelegítővel",
+    "unit": "db",
+    "material": 350000,
+    "labor": 400000,
+    "qty": 0
+  },
+  {
+    "id": 214,
+    "category": "Gépészet",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Szennyvíz csatorna kialakítása",
+    "unit": "db",
+    "material": 200000,
+    "labor": 200000,
+    "qty": 0
+  },
+  {
+    "id": 215,
+    "category": "Gépészet",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Monoblokkos WC beépítése",
+    "unit": "db",
+    "material": 100000,
+    "labor": 35000,
+    "qty": 0
+  },
+  {
+    "id": 216,
+    "category": "Gépészet",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Falra függesztett kerámia mosdó beépítése",
+    "unit": "db",
+    "material": 100000,
+    "labor": 35000,
+    "qty": 0
+  },
+  {
+    "id": 217,
+    "category": "Gépészet",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Akril zuhanytálca és sarok zuhanykabin beépítése",
+    "unit": "db",
+    "material": 150000,
+    "labor": 75000,
+    "qty": 0
+  },
+  {
+    "id": 218,
+    "category": "Gépészet",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Csaptelepek beépítése",
+    "unit": "db",
+    "material": 10000,
+    "labor": 30000,
+    "qty": 0
+  },
+  {
+    "id": 219,
+    "category": "Gépészet",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Szaniterek bontása és elszállítása",
+    "unit": "db",
+    "material": 5000,
+    "labor": 20000,
+    "qty": 0
+  },
+  {
+    "id": 220,
+    "category": "Nyílászárók",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Beltéri ajtó nyílás kialakítás és beépítés tűzgátló ajtóval",
+    "unit": "db",
+    "material": 110000,
+    "labor": 35000,
+    "qty": 0
+  },
+  {
+    "id": 221,
+    "category": "Nyílászárók",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Beltéri ajtók, burkolatváltók beépítése",
+    "unit": "db",
+    "material": 120000,
+    "labor": 25000,
+    "qty": 0
+  },
+  {
+    "id": 222,
+    "category": "Homlokzat",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "EPS80 grafitos homlokzati szigetelés ragasztása 10 cm vastagságban",
+    "unit": "m²",
+    "material": 4100,
+    "labor": 5000,
+    "qty": 0
+  },
+  {
+    "id": 223,
+    "category": "Homlokzat",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Lábazati XPS szigetelés 12 cm vastagságban",
+    "unit": "m²",
+    "material": 6100,
+    "labor": 5000,
+    "qty": 0
+  },
+  {
+    "id": 224,
+    "category": "Homlokzat",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Drén lemez fektetése XPS szigetelés elé",
+    "unit": "m²",
+    "material": 600,
+    "labor": 3000,
+    "qty": 0
+  },
+  {
+    "id": 225,
+    "category": "Homlokzat",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Szilikon alapvakolat alapozása és felhordása",
+    "unit": "m²",
+    "material": 1800,
+    "labor": 7000,
+    "qty": 0
+  },
+  {
+    "id": 226,
+    "category": "Homlokzat",
+    "group": "Korábbi ajánlatok alapján",
+    "name": "Élek kialakítása",
+    "unit": "m",
+    "material": 1500,
+    "labor": 3000,
+    "qty": 0
+  }
+]
